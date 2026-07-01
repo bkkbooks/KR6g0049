@@ -1,0 +1,83 @@
+canonical_identifier: bkk:krp/KR6g0049/v1
+canonical_location: https://kanripo.org/bkk/KR6g0049/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 遺教經論住法記
+  identifiers:
+    alt_id:
+    - X53n0845
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0845.xml
+    old_id: X53n0845
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6g0049_000.yaml, hash: 'sha256:6faa44db272216a8728c958d4beb904821118a4fb39cfdb4e6f45b86ce40b1c6'}
+  - {seq: 1, filename: KR6g0049_001.yaml, hash: 'sha256:c6652ac9a42c2fb782e7b68f9814dcd7f2971c9d252e9d1dcdeea627863545ed'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6g0049_000.markers.yaml, hash: 'sha256:f02349009b0e9c6d350fa078e3f5fe7b55a72c9901d1bc25fd2160c0ec15f92a'}
+  - {seq: 1, role: markers, filename: assets/KR6g0049_001.markers.yaml, hash: 'sha256:de2010fa0713e172972f3adbcfa3cbb454b8b02d291e63a48f678f5b89a279e5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 845-A 遺教經論科
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-2
+    span:
+    - front
+    - 2135
+    - 2135
+  label: No. 845-B 遺教經論住法記(并序)
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-3
+    span:
+    - front
+    - 2359
+    - 2359
+  label: 遺教經論住法記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0049_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 37437
+  label: 遺教經論住法記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0049_X_001-mulu-1
+    span:
+    - body
+    - 37303
+    - 37303
+  label: No. 845-C
+  type: mulu
+  level: 1
+hash: sha256:ffef4b5a3a635fdb02f943c1a309236f08d22b5bbc02d5e139acd46d86a65fde
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

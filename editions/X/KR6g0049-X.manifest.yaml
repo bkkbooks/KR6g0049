@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6g0049/X/v1
+canonical_location: https://kanripo.org/bkk/KR6g0049/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 遺教經論住法記
+  identifiers:
+    krp: KR6g0049
+    cbeta: X53n0845
+    cbeta_old_id: X53n0845
+    authorityid: CA0003750
+    json_key: X0845
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0845.xml
+    old_id: X53n0845
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6g0049_000-X.yaml, hash: 'sha256:dd9b6052393a4db95282d6027b2a9cc245e2b25b90d7bc97e12a13c5b07fe83a'}
+  - {seq: 1, filename: KR6g0049_001-X.yaml, hash: 'sha256:fdc77ad66ec7e9733dad12230576319b319644b38aede6b94dbeb97bc35b231d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6g0049_000-X.markers.yaml, hash: 'sha256:53188dedbe4ce87379fbb8916b5f28bce04269b31449b74f1df2b50ab3884f14'}
+  - {seq: 1, role: markers, filename: assets/KR6g0049_001-X.markers.yaml, hash: 'sha256:fe1dc5594f9b05a9ee74a6acf6da060e836da4cb0088b0d930d585cf7253e749'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 845-A 遺教經論科
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-2
+    span:
+    - front
+    - 2135
+    - 2135
+  label: No. 845-B 遺教經論住法記(并序)
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6g0049_X_000-mulu-3
+    span:
+    - front
+    - 2359
+    - 2359
+  label: 遺教經論住法記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0049_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 37437
+  label: 遺教經論住法記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0049_X_001-mulu-1
+    span:
+    - body
+    - 37303
+    - 37303
+  label: No. 845-C
+  type: mulu
+  level: 1
+hash: sha256:e3d80843b0984b2abcf657187117f41dcfe1d6f15fd7c356250bcc9f5ca460e8
