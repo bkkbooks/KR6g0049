@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6g0049_000-X.yaml, hash: 'sha256:dd9b6052393a4db95282d6027b2a9cc245e2b25b90d7bc97e12a13c5b07fe83a'}
+  - {seq: 0, filename: KR6g0049_000-X.yaml, hash: 'sha256:4cb84d7211668db63084f65d56b536e943f7d980d9263383be52fec0ae8f3f71'}
   - {seq: 1, filename: KR6g0049_001-X.yaml, hash: 'sha256:fdc77ad66ec7e9733dad12230576319b319644b38aede6b94dbeb97bc35b231d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6g0049_000-X.markers.yaml, hash: 'sha256:53188dedbe4ce87379fbb8916b5f28bce04269b31449b74f1df2b50ab3884f14'}
+  - {seq: 0, role: markers, filename: assets/KR6g0049_000-X.markers.yaml, hash: 'sha256:0ad66a6645e32c1550a9c92a1c0921a300efd1d1bbea08841ab922aff77d0ae9'}
   - {seq: 1, role: markers, filename: assets/KR6g0049_001-X.markers.yaml, hash: 'sha256:fe1dc5594f9b05a9ee74a6acf6da060e836da4cb0088b0d930d585cf7253e749'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6g0049_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 845-A 遺教經論科
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6g0049_X_000-mulu-2
     span:
-    - front
+    - body
     - 2135
     - 2135
   label: No. 845-B 遺教經論住法記(并序)
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6g0049_X_000-mulu-3
     span:
-    - front
+    - body
     - 2359
     - 2359
   label: 遺教經論住法記
@@ -75,4 +75,4 @@ table_of_contents:
   label: No. 845-C
   type: mulu
   level: 1
-hash: sha256:e3d80843b0984b2abcf657187117f41dcfe1d6f15fd7c356250bcc9f5ca460e8
+hash: sha256:ee5322eca89e675292dc2d37a089fc6544ffc3572a4f3298cd86fbd65480071e
